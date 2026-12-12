@@ -1,0 +1,6 @@
+{
+  "name": "Frostdrift",
+  "description": "A cozy 3D isometric snow-plowing game where you clear snow-covered town blocks against the clock, chain clean-drift combos, unlock plow upgrades, and hear crisp synth sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
